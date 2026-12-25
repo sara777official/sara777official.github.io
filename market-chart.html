@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Market Chart - Sara 777</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Quicksand", sans-serif;
+      background: #ffffff;
+      color: #222222;
+    }
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 40px 16px;
+    }
+    .btn-back {
+      display: inline-block;
+      padding: 8px 16px;
+      background: #6c757d;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .btn-back:hover {
+      background: #5a6268;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 30px;
+      font-weight: 700;
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #333333;
+      padding: 12px;
+      text-align: center;
+      vertical-align: middle;
+      font-size: 14px;
+    }
+    th {
+      background: #f3b82c;
+      color: #ffffff;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="charts.html" class="btn-back">&larr; Back</a>
+    <h2 id="chartTitle">Market Chart</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+            <th>Sat</th>
+            <th>Sun</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>21 Dec 2026</b><br>to<br><b>27 Dec 2026</b></td>
+            <td>890<br><b>79</b><br>478</td>
+            <td>180<br><b>98</b><br>567</td>
+            <td>230<br><b>59</b><br>117</td>
+            <td>458<br><b>76</b><br>178</td>
+            <td>580<br><b>32</b><br>237</td>
+            <td>***</td>
+            <td>***</td>
+          </tr>
+          <tr>
+            <td><b>14 Dec 2026</b><br>to<br><b>20 Dec 2026</b></td>
+            <td>360<br><b>93</b><br>238</td>
+            <td>124<br><b>77</b><br>250</td>
+            <td>356<br><b>49</b><br>568</td>
+            <td>770<br><b>40</b><br>389</td>
+            <td>120<br><b>39</b><br>478</td>
+            <td>459<br><b>88</b><br>125</td>
+            <td>220<br><b>40</b><br>578</td>
+          </tr>
+          <tr>
+            <td><b>07 Dec 2026</b><br>to<br><b>13 Dec 2026</b></td>
+            <td>780<br><b>56</b><br>123</td>
+            <td>779<br><b>30</b><br>479</td>
+            <td>179<br><b>75</b><br>348</td>
+            <td>460<br><b>06</b><br>358</td>
+            <td>237<br><b>25</b><br>780</td>
+            <td>178<br><b>62</b><br>200</td>
+            <td>340<br><b>18</b><br>459</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const market = params.get("market") || "BALAJI";
+    document.title = market + " Chart - Sara 777";
+    document.getElementById("chartTitle").textContent = market + " Chart";
+  </script>
+</body>
+</html>

@@ -71,7 +71,7 @@
       "WORLI MUMBAI", "WORLI MUMBAI DAY"
     ];
     document.getElementById("marketsList").innerHTML = markets
-      .map((m) => `<a class="market-box" href="index.html#timetable">${m}</a>`)
+      .map((m) => `<a class="market-box" href="market-chart.html?market=${encodeURIComponent(m)}">${m}</a>`)
       .join("");
 
     const navToggle = document.getElementById("navToggle");
