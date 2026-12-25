@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markets - Sara 777</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .market-box {
+      padding: 15px;
+      margin-bottom: 10px;
+      background: #f3b82c;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 700;
+      border-radius: 5px;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .market-box:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="header-nav bg-light-gray">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand-logo" aria-label="Sara 777 Home">
+          <img src="images/logo.png" alt="Sara 777" style="height: 60px; width: auto; border-radius: 12px;" />
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="charts.html" class="active">Charts</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+
+        <a href="index.html#download" class="btn-outline-primary">Download App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 40px 16px; max-width: 600px;">
+    <h3 style="text-align: center; margin-bottom: 24px;">Select Market</h3>
+    <div id="marketsList"></div>
+  </main>
+
+  <script>
+    const markets = [
+      "BALAJI", "BOMBAY NIGHT", "CENTRAL BOMBAY", "JANTA MORNING",
+      "KALYAN", "KALYAN MORNING", "KALYAN NIGHT", "KARNATAKA DAY",
+      "KARNATAKA NIGHT", "MADHUR DAY", "MADHUR MORNING", "MADHUR NIGHT",
+      "MADHURI", "MADHURI NIGHT", "MAIN BAZAR", "MAIN BAZAR DAY",
+      "MILAN DAY", "MILAN MORNING", "MILAN NIGHT", "OLD MAIN MUMBAI",
+      "OLD MUMBAI", "PADMAVATHI", "PADMAVATHI NIGHT", "PRABHAT",
+      "RAJDHANI DAY", "RAJDHANI NIGHT", "RATAN KHATRI", "SRIDEVI",
+      "SRIDEVI MORNING", "SRIDEVI NIGHT", "SUPREME DAY", "SUPREME NIGHT",
+      "TIME BAZAR", "TIME BAZAR DAY", "TIME BAZAR MORNING",
+      "WORLI MUMBAI", "WORLI MUMBAI DAY"
+    ];
+    document.getElementById("marketsList").innerHTML = markets
+      .map((m) => `<a class="market-box" href="index.html#timetable">${m}</a>`)
+      .join("");
+
+    const navToggle = document.getElementById("navToggle");
+    const navLinks = document.getElementById("navLinks");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    }
+  </script>
+</body>
+</html>
